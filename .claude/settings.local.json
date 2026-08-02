@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod +x *)",
+      "Bash(git init *)",
+      "Bash(git add *)",
+      "Bash(git config *)",
+      "Bash(git commit *)",
+      "Bash(gh *)",
+      "Read(//root/**)",
+      "Bash(zip -r myproject.zip myproject/ -x \"myproject/.git/*\" \"myproject/venv/*\" \"myproject/__pycache__/*\")",
+      "Bash(apt-get update *)",
+      "Bash(apt-get install *)"
+    ]
+  }
+}
